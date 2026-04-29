@@ -1,0 +1,1 @@
+manifold-endpoint-collector setup --api-key WfwtKr7R7X3Ad6t2vRVfBR2myycmwvfF --endpoint https://weave.app.manifoldsecurity.io/ --attach-mode hooks
