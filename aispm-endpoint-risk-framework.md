@@ -1,7 +1,9 @@
 # A Risk Framework for Endpoint AI Agents (AISPM-E)
 
 **Status:** Draft v0.1 — working document for circulation
+
 **Scope:** Endpoint AI agents (coding agents and knowledge-worker agents) running with delegated human authority
+
 **Purpose:** Establish a defensible, actionable model for rating and reducing the risk of endpoint AI agents, replacing the CSPM "deviation-from-known-good" model that does not transfer to this domain.
 
 ---
